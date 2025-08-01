@@ -1,6 +1,6 @@
 # site
 # Sobre
-# Refatoração de um site implementando recursos de acessibilidade no html, css e JS.
+ Refatoração de um site implementando recursos de acessibilidade no html, css e JS.
 
  Recursos de acessibilidade
  Atributos aria
